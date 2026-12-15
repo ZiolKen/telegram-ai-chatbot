@@ -82,6 +82,7 @@ def _fq_get(key: str, idx: int) -> str | None:
 # Model label map
 # ─────────────────────────────────────────────────────────────
 _MODEL_LABELS: dict[str, str] = {
+    "gemini-4-hydrogen":                   "4 Hydrogen 💧",
     "gemini-3.8-flash":                    "3.8 Flash 🌐",
     "gemini-3.7-flash":                    "3.7 Flash ⚜️",
     "gemini-3.6-flash":                    "3.6 Flash 🔰",
